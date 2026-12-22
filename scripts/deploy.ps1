@@ -12,7 +12,7 @@ if (-not $context) {
 }
 
 # Read Kubernetes deployment template
-$templatePath = Join-Path $workspace "k8s\deployment.yaml"
+$templatePath = Join-Path $workspace "kube/kustomize/overlays/kustomization.yaml"
 $outputPath = Join-Path $workspace "deployment.generated.yaml"
 
 $yaml = Get-Content -LiteralPath $templatePath -Raw
