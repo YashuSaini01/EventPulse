@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 
 metadata:
-  name: eventpulse-deploy
+  name: eventpulse
 
 spec:
   replicas: 1

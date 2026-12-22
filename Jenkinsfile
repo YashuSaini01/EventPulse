@@ -7,6 +7,7 @@ disableConcurrentBuilds()
 
 environment {
 APP_NAME = 'eventpulse'
+DEPLOYMENT_NAME = 'eventpulse'
 MINIKUBE_PROFILE = 'minikube'
 KUBE_CONTEXT = 'minikube'
 }
