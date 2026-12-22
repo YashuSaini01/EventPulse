@@ -87,7 +87,7 @@ steps {
 bat '''
 powershell -NoProfile ^
 -ExecutionPolicy Bypass ^
--File scripts\deploy.ps1
+-File scripts/deploy.ps1
 '''
 }
 }
