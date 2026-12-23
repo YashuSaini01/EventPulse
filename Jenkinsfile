@@ -7,6 +7,7 @@ disableConcurrentBuilds()
 
 environment {
 APP_NAME = 'eventpulse'
+DEPLOYMENT_NAME = 'eventpulse'
 MINIKUBE_PROFILE = 'minikube'
 KUBE_CONTEXT = 'minikube'
 }
@@ -87,7 +88,7 @@ steps {
 bat '''
 powershell -NoProfile ^
 -ExecutionPolicy Bypass ^
--File scripts\deploy.ps1
+-File scripts/deploy.ps1
 '''
 }
 }

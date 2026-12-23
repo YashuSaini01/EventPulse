@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 
 metadata:
-  name: eventpulse-deploy
+  name: eventpulse
 
 spec:
   replicas: 1
@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: eventpulse
-          image: '__IMAGE__'
+          image: __IMAGE__
           imagePullPolicy: Never
           ports:
             - containerPort: 8081
